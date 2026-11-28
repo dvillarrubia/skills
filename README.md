@@ -14,6 +14,7 @@ Skills de [Claude Code](https://claude.com/claude-code) listas para usar. Un sit
 | [`auditor-geo`](auditor-geo/) | Audita si la IA puede **leer y citar una página** con un semáforo de 7 pilares (renderizado, schema, acceso de bots, densidad, encabezados, llms.txt y citabilidad), cada uno con su evidencia. Script Python sin dependencias. | `/auditor-geo` |
 | [`medicion-menciones`](medicion-menciones/) | Mide cada semana si la IA **menciona y cita tu marca**, por ICP y fase, con una batería fija de preguntas; cuenta menciones, posición y citas y redacta un informe borrador. Puede lanzar la batería por OpenRouter (simula por defecto, con tope de gasto). Script Python sin dependencias. | `/medicion-menciones` |
 | [`practica-seo-geo`](practica-seo-geo/) | **Práctica completa de clase**: el SOP de contenidos SEO/GEO de principio a fin sobre una web real (caso Café Barsel). Tono + ICP, keyword research con **minería de keywords de competidores**, visibilidad en Google y en IA, cobertura, briefing con el expertise del cliente y redacción auditada. Viene **resuelta y lista para proyectar** (carpeta `DEMO/` + informe visual). Motor Python (14 pasos); en clase se ejecuta sin claves reutilizando las capturas. | `/practica-seo-geo` |
+| [`articulos-con-ia`](articulos-con-ia/) | Fabrica un **artículo con IA en diez fases** sin que suene a IA: las seis primeras reúnen lo que el modelo no tiene (preguntas reales de Google, qué dicen los que ya salen primeros, tu experiencia con dato y fecha, perfil y tono), en la séptima redacta, y las dos últimas lo corrigen contra criterios que se responden sí o no. Incluye las dos plantillas de briefing y un caso real resuelto de punta a punta. Markdown puro, sin dependencias. | `/articulos-con-ia` |
 
 ## Instalación rápida (un comando)
 
@@ -80,6 +81,7 @@ Algunas skills necesitan herramientas concretas; cada `SKILL.md` lo indica al pr
 - `content-prioritization-ai-search` necesita **Python 3.10+** y `openpyxl`. Dentro de su carpeta: `pip install -r requirements.txt` (solo hace falta si trabajas con Excel).
 - `auditor-geo` necesita **Python 3.10+** (sin dependencias) y, para cerrar el pilar de renderizado, un navegador que el agente pueda manejar.
 - `medicion-menciones` necesita **Python 3.10+** (sin dependencias). Para lanzar la batería de verdad, una clave de OpenRouter con tope de gasto.
+- `articulos-con-ia` no necesita nada instalado: es Markdown puro. Sí hace falta **poder mirar Google a mano** (el recuadro de «Otras preguntas», las búsquedas relacionadas y el autocompletar), porque las preguntas del artículo salen de ahí y no de lo que deduzca un modelo.
 
 ## Autoría y uso
 
